@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27428.2037
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{118BDD1F-FD83-424F-842D-023D6BE7088C}"
+	ProjectSection(SolutionItems) = preProject
+		Home.md = Home.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{A32CA15C-3C92-4552-81C7-975C61BF5D1A}"
+	ProjectSection(SolutionItems) = preProject
+		Images\About.png = Images\About.png
+		Images\CommandLine1.png = Images\CommandLine1.png
+		Images\CommandLine2.png = Images\CommandLine2.png
+		Images\MainWindow.png = Images\MainWindow.png
+		Images\Mute.png = Images\Mute.png
+		Images\Search.png = Images\Search.png
+		Images\Settings.png = Images\Settings.png
+		Images\Sound.png = Images\Sound.png
+		Images\Toast.png = Images\Toast.png
+		Images\Update.png = Images\Update.png
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A32CA15C-3C92-4552-81C7-975C61BF5D1A} = {118BDD1F-FD83-424F-842D-023D6BE7088C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FA2AF89-732F-4DDA-AD86-DA817A08C534}
+	EndGlobalSection
+EndGlobal
