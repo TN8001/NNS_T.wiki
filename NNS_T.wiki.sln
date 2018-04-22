@@ -5,7 +5,17 @@ VisualStudioVersion = 15.0.27428.2037
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{118BDD1F-FD83-424F-842D-023D6BE7088C}"
 	ProjectSection(SolutionItems) = preProject
+		_Footer.md = _Footer.md
+		_Sidebar.md = _Sidebar.md
 		Home.md = Home.md
+		アプリについてページ.md = アプリについてページ.md
+		コマンドライン.md = コマンドライン.md
+		メインウィンドウ.md = メインウィンドウ.md
+		検索の一時停止.md = 検索の一時停止.md
+		検索ページ.md = 検索ページ.md
+		設定ページ.md = 設定ページ.md
+		通知ウィンドウ.md = 通知ウィンドウ.md
+		通知除外ページ.md = 通知除外ページ.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{A32CA15C-3C92-4552-81C7-975C61BF5D1A}"
