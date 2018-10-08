@@ -27,6 +27,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{A32CA1
 		Images\Search.png = Images\Search.png
 		Images\Settings.png = Images\Settings.png
 		Images\Sound.png = Images\Sound.png
+		Images\Theme.png = Images\Theme.png
 		Images\TimerStopArea.png = Images\TimerStopArea.png
 		Images\Toast.png = Images\Toast.png
 		Images\Update.png = Images\Update.png
